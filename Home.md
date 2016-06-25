@@ -17,3 +17,4 @@ Welcome to the VierGewinnt wiki!
 
 ### ToDo ohne zugewiesene Verantwortlichkeit
 * Klasse _VierGewinntSpiel_ muss die Spieler als Objekte der Klasse _Spieler_ verwalten, um deren Zustände ändern zu können. Auf diese Zustände greift der _GameServer_ zu, um den Kontext einer Client-Anfrage zu ermittelnund dem Client zu melden, dass er am Zug ist. (siehe oben)
+* Zustände als globale Konstanten
