@@ -14,7 +14,8 @@ Welcome to the VierGewinnt wiki!
 
 ### ToDo GUI
 * Wir benötigen ein Textfeld für den Spielernamen und ein Rückmeldefeld, ob dieser Name noch frei ist.
-* wir benötigen Textfelder für IP und Port des Servers.
+* Wir benötigen Textfelder für IP und Port des Servers.
+* Wir brauchen ein Textfeld für die Darstellung der Antworten des Servers.
 * Ruth wollte, dass man den Spielernamen aus einer Liste wählen kann. Das müsste ebenfalls in der GUI implementiert werden. (Ich sehe das Problem von race conditions, wenn z.B. 3 Spieler gleichzeitig zyklisch ihren Gegenspieler auswählen. Alternative: Der Server weist paarweise einfach Gegenspieler zu.)
 
 ### ToDo ohne zugewiesene Verantwortlichkeit
