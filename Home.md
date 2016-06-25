@@ -7,9 +7,8 @@ Welcome to the VierGewinnt wiki!
 * Klasse _VierGewinntSpiel_ muss die Spieler als Objekte der Klasse _Spieler_ verwalten, um deren Zustände ändern zu können. Auf diese Zustände greift der _GameServer_ zu, um den Kontext einer Client-Anfrage zu ermitteln und dem Client zu melden, dass er am Zug ist. **WIP** (Heiko)
  * Konstruktor _VierGewinntSpiel(Spieler pSpieler1, Spieler pSpieler2)_ schreiben &#9745;
  * Code review: Verwaltung des aktiven Spielers **WIP**
-* Aufrufe an die Spiellogik aus dem GUI über Gameclient abwickeln (?)
-* Frage klären, wie die GUI darüber informiert wird, dass der Spieler am Zug ist. Event handling? (Wie?) Wiederholte Abfrage? (Unschön)
- * in GUI: spielerGewonnen() als Methode implementieren, die von _GameClient_ aufgerufen wird(?): Nachteil: die Methode müsste public sein.
+* Protokoll mit Zustandscache im _GameClient_ implementieren
+* Aufrufe an die Spiellogik aus dem GUI über Gameclient abwickeln
 * Ein GUI-Objekt muss nur noch einen Spieler repräsentieren.
 
 ### ToDo GUI
