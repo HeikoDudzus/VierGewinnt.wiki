@@ -1,9 +1,9 @@
 Welcome to the VierGewinnt wiki!
 
 ### ToDo Network
-* abstrakte Klassen Server und Client einfügen
-* Templates für GameServer und GameClient einfügen
-* Protokoll im GameServer implementieren
+* abstrakte Klassen Server und Client einfügen ![Done](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcToSzBl_XQpv32QgM4jeU2GziOI2WopCoqlnbBWhpLvmfbmu__7UQ)
+* Templates für GameServer und GameClient einfügen ![Done](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcToSzBl_XQpv32QgM4jeU2GziOI2WopCoqlnbBWhpLvmfbmu__7UQ)
+* Protokoll im GameServer implementieren **WIP**
 * Aufrufe der Spiellogik aus dem GUI über Gameclient abwickeln (?)
 
 ### ToDo GUI
