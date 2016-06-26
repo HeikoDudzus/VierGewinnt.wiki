@@ -36,3 +36,6 @@ Welcome to the VierGewinnt wiki!
 ### _GameClient_ und _GUI_
 * _GUI_ übergibt dem Konstruktor _GameClient()_ auch das Button-Array und ein Textfeld zur Ausgabe der Meldungen des Servers. &#9745;
 * _GUI_ sollte nur noch Mausklicks auf Buttons verarbeiten. Die Änderung der Darstellung mit Farbe oder Beschriftung sollte von _GameClient_ aus erfolgen, weil der Gameclient auf Netzwerkereignisse reagieren kann.
+* _buttonsFreiGegeben_: Das sollte vom GameServer entschieden werden. Er verwaltet die Zustände ACTIVE und PASSIVE. GUI schickt einfach eine Anfrage an den GameServer und der entscheidet, ob der anfragende Client dazu gerade durch den Zustand ACTIVE berechtigt ist. 
+ * Falls nicht, sendet er eine Fehlermeldung gemäß Protokoll
+ * falls schon, gibt er den Zug an das _VierGewinnt_Spiel_ weiter, wartet auf Rückmeldung von _setzeSymbol()_, ändert ggf. den Zustand, meldet den Spielzug an die Clients und meldet die Zustände.
