@@ -1,15 +1,14 @@
 Welcome to the VierGewinnt wiki!
 
-### ToDo Network (Heiko)
+### ToDo Network
 * abstrakte Klassen Server und Client einfügen &#9745;
 * Templates für GameServer und GameClient einfügen &#9745;
 * Protokoll im GameServer implementieren **WIP**
-* Klasse _VierGewinntSpiel_ muss die Spieler als Objekte der Klasse _Spieler_ verwalten, um deren Zustände ändern zu können. Auf diese Zustände greift der _GameServer_ zu, um den Kontext einer Client-Anfrage zu ermitteln und dem Client zu melden, dass er am Zug ist. **WIP** (Heiko)
+* Klasse _VierGewinntSpiel_ muss die Spieler als Objekte der Klasse _Spieler_ verwalten, um deren Zustände ändern zu können. Auf diese Zustände greift der _GameServer_ zu, um den Kontext einer Client-Anfrage zu ermitteln und dem Client zu melden, dass er am Zug ist. **WIP**
  * Konstruktor _VierGewinntSpiel(Spieler pSpieler1, Spieler pSpieler2)_ schreiben &#9745;
  * Code review: Verwaltung des aktiven Spielers (Gerrit? kennst den Code genauer?)
-* Protokoll mit Zustandscache im _GameClient_ implementieren
+* Protokoll mit Zustandscache im _GameClient_ implementieren (Heiko)
 * Aufrufe an die Spiellogik aus dem GUI über Gameclient abwickeln
-* Ein GUI-Objekt muss nur noch einen Spieler repräsentieren.
 
 ### ToDo GUI
 * Eingabefelder für IP und Port des Servers und Button zum Verbinden
