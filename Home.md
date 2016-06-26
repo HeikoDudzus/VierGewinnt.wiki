@@ -15,9 +15,8 @@ Welcome to the VierGewinnt wiki!
 * Textfeld für den Spielernamen und ein Rückmeldefeld, ob dieser Name noch frei ist
 * Textfeld für die Darstellung der Antworten des Servers muss noch positioniert werden.
 * Statusanzeige, ob der Spieler an der Reihe ist (aktiv/passiv)
-* (Ruth wollte, dass man den Spielernamen aus einer Liste wählen kann. Das müsste ebenfalls in der GUI implementiert werden. Ich sehe das Problem von race conditions, wenn z.B. 3 Spieler gleichzeitig zyklisch ihren Gegenspieler auswählen. Alternative: Der Server weist paarweise einfach Gegenspieler zu.)
 * _setzeNeuesSpiel()_:
- * _GameServer_ initiiert Spiel
+ * _GameServer_ initiiert Spiel &#9745;
  * _GUI_ fordert am Server neues Spiel an
 * _spielerGewonnen(String str)_:
  * sollte umgewandelt werden in _spielerGewonnen()_ und nur den Status des Spielers abfragen, den die GUI repräsentiert.
