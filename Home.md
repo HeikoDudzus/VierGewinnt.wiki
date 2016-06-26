@@ -6,16 +6,23 @@ Welcome to the VierGewinnt wiki!
 * Protokoll im GameServer implementieren **WIP**
 * Klasse _VierGewinntSpiel_ muss die Spieler als Objekte der Klasse _Spieler_ verwalten, um deren Zustände ändern zu können. Auf diese Zustände greift der _GameServer_ zu, um den Kontext einer Client-Anfrage zu ermitteln und dem Client zu melden, dass er am Zug ist. **WIP** (Heiko)
  * Konstruktor _VierGewinntSpiel(Spieler pSpieler1, Spieler pSpieler2)_ schreiben &#9745;
- * Code review: Verwaltung des aktiven Spielers **WIP**
+ * Code review: Verwaltung des aktiven Spielers (Gerrit? kennst den Code genauer?)
 * Protokoll mit Zustandscache im _GameClient_ implementieren
 * Aufrufe an die Spiellogik aus dem GUI über Gameclient abwickeln
 * Ein GUI-Objekt muss nur noch einen Spieler repräsentieren.
 
 ### ToDo GUI
-* Wir benötigen ein Textfeld für den Spielernamen und ein Rückmeldefeld, ob dieser Name noch frei ist.
-* Wir benötigen Textfelder für IP und Port des Servers.
-* Wir brauchen ein Textfeld für die Darstellung der Antworten des Servers.
-* Ruth wollte, dass man den Spielernamen aus einer Liste wählen kann. Das müsste ebenfalls in der GUI implementiert werden. (Ich sehe das Problem von race conditions, wenn z.B. 3 Spieler gleichzeitig zyklisch ihren Gegenspieler auswählen. Alternative: Der Server weist paarweise einfach Gegenspieler zu.)
+* Eingabefelder für IP und Port des Servers und Button zum Verbinden
+* Textfeld für den Spielernamen und ein Rückmeldefeld, ob dieser Name noch frei ist
+* Textfeld für die Darstellung der Antworten des Servers
+* Statusanzeige, ob der Spieler an der Reihe ist (aktiv/passiv)
+* (Ruth wollte, dass man den Spielernamen aus einer Liste wählen kann. Das müsste ebenfalls in der GUI implementiert werden. Ich sehe das Problem von race conditions, wenn z.B. 3 Spieler gleichzeitig zyklisch ihren Gegenspieler auswählen. Alternative: Der Server weist paarweise einfach Gegenspieler zu.)
+* _setzeNeuesSpiel()_:
+ * _GameServer_ initiiert Spiel
+ * _GUI_ fordert am Server neues Spiel an
+* _spielerGewonnen(String str)_:
+ * sollte umgewandelt werden in _spielerGewonnen()_ und nur den Status des Spielers abfragen, den die GUI repräsentiert.
+* _setzeSymbol(int i, int j)_ kann problemlos an den _GameClient_ gestellt werden.
 
 ### ToDo ohne zugewiesene Verantwortlichkeit
 * Zustände als globale Konstanten (Interface) &#9745;
