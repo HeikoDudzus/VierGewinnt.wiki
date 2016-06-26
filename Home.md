@@ -25,3 +25,7 @@ Welcome to the VierGewinnt wiki!
 
 ### ToDo ohne zugewiesene Verantwortlichkeit
 * Zustände als globale Konstanten (Interface) &#9745;
+
+### _GameServer_
+* Führt eine Warteschlange von Spielern im Zustand WAIT. &#9745;
+* Testet bei jedem neuen Spieler, der in Zustand WAIT kommt, ob ein Gegenspieler vorhanden ist, und beginnt gegebenenfalls ein _VierGewinntSpiel_. Die Spiele werden in einer Liste gespeichert. &#9745;
