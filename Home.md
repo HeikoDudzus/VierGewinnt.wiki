@@ -29,7 +29,9 @@ Welcome to the VierGewinnt wiki!
 * Führt eine Warteschlange von Spielern im Zustand WAIT. &#9745;
 * Testet bei jedem neuen Spieler, der in Zustand WAIT kommt, ob ein Gegenspieler vorhanden ist, und beginnt gegebenenfalls ein _VierGewinntSpiel_. Die Spiele werden in einer Liste gespeichert. &#9745;
 * _processActive()_:
- * muss "MOVE"-Nachricht verarbeiten und an _VierGewinntSpiel_ schicken, Rückmeldung an Client senden
+ * muss "MOVE"-Nachricht verarbeiten und an _VierGewinntSpiel_ schicken, Rückmeldung an Client senden: entscheidet, ob der anfragende Client dazu gerade durch den Zustand ACTIVE berechtigt ist. 
+ * Falls nicht, sendet er eine Fehlermeldung gemäß Protokoll
+ * falls schon, gibt er den Zug an das _VierGewinnt_Spiel_ weiter, wartet auf Rückmeldung von _setzeSymbol()_, ändert ggf. den Zustand, meldet den Spielzug an die Clients und meldet die Zustände.
  * muss überprüfen, ob aktiver Spieler gewonnen hat und in diesem Falle beide Clients informieren, evtl. Spiel beenden, aus Liste löschen, Clients in Zustand WAIT setzen, in die Warteschlange einfügen.
  * muss überprüfen, ob letztes Feld belegt ist und das Spiel damit unentschieden ist, gegebenenfalls beide Clients informieren, Spiel beenden, aus Liste löschen, Clients in Zustand WAIT setzen, in die Warteschlange einfügen.
 
