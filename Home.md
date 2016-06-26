@@ -13,7 +13,7 @@ Welcome to the VierGewinnt wiki!
 ### ToDo GUI
 * Eingabefelder für IP und Port des Servers und Button zum Verbinden
 * Textfeld für den Spielernamen und ein Rückmeldefeld, ob dieser Name noch frei ist
-* Textfeld für die Darstellung der Antworten des Servers
+* Textfeld für die Darstellung der Antworten des Servers muss noch positioniert werden.
 * Statusanzeige, ob der Spieler an der Reihe ist (aktiv/passiv)
 * (Ruth wollte, dass man den Spielernamen aus einer Liste wählen kann. Das müsste ebenfalls in der GUI implementiert werden. Ich sehe das Problem von race conditions, wenn z.B. 3 Spieler gleichzeitig zyklisch ihren Gegenspieler auswählen. Alternative: Der Server weist paarweise einfach Gegenspieler zu.)
 * _setzeNeuesSpiel()_:
@@ -29,3 +29,7 @@ Welcome to the VierGewinnt wiki!
 ### _GameServer_
 * Führt eine Warteschlange von Spielern im Zustand WAIT. &#9745;
 * Testet bei jedem neuen Spieler, der in Zustand WAIT kommt, ob ein Gegenspieler vorhanden ist, und beginnt gegebenenfalls ein _VierGewinntSpiel_. Die Spiele werden in einer Liste gespeichert. &#9745;
+
+### _GameClient_ und _GUI_
+* _GUI_ übergibt dem Konstruktor _GameClient()_ auch das Button-Array und ein Textfeld zur Ausgabe der Meldungen des Servers. &#9745;
+* _GUI_ sollte nur noch Mausklicks auf Buttons verarbeiten. Die Änderung der Darstellung mit Farbe oder Beschriftung sollte von _GameClient_ aus erfolgen, weil der Gameclient auf Netzwerkereignisse reagieren kann.
