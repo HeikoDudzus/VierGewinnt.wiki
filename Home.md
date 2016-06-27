@@ -1,14 +1,8 @@
 Welcome to the VierGewinnt wiki!
 
 ### ToDo Network
-* abstrakte Klassen Server und Client einfügen &#9745;
-* Templates für GameServer und GameClient einfügen &#9745;
 * Protokoll im GameServer implementieren **WIP**
-* Klasse _VierGewinntSpiel_ muss die Spieler als Objekte der Klasse _Spieler_ verwalten, um deren Zustände ändern zu können. Auf diese Zustände greift der _GameServer_ zu, um den Kontext einer Client-Anfrage zu ermitteln und dem Client zu melden, dass er am Zug ist. **WIP**
- * Konstruktor _VierGewinntSpiel(Spieler pSpieler1, Spieler pSpieler2)_ schreiben &#9745;
- * Code review: Verwaltung des aktiven Spielers (Gerrit? kennst den Code genauer?)
-* Protokoll mit Zustandscache im _GameClient_ implementieren (Heiko)
-* Aufrufe an die Spiellogik aus dem GUI über Gameclient abwickeln
+* Protokoll (mit Zustandscache?) im _GameClient_ implementieren
 
 ### ToDo GUI
 * Eingabefelder für IP und Port des Servers und Button zum Verbinden
@@ -23,9 +17,6 @@ Welcome to the VierGewinnt wiki!
 * _setzeSymbol(int i, int j)_ kann problemlos an den _GameClient_ gestellt werden.
 * Überlegung: In jedem GUI wird der eigene Spieler als gelb oder "X" gekennzeichnet, dann braucht neben dem Namen kein 
 * Abfrage der Mausklicks mit Mouse-Adapter statt Schleifen (wie in Minesweeper)
-
-### ToDo ohne zugewiesene Verantwortlichkeit
-* Zustände als globale Konstanten (Interface) &#9745;
 
 ### _GameServer_
 * Führt eine Warteschlange von Spielern im Zustand WAIT. &#9745;
@@ -45,4 +36,4 @@ Welcome to the VierGewinnt wiki!
  * falls schon, gibt er den Zug an das _VierGewinnt_Spiel_ weiter, wartet auf Rückmeldung von _setzeSymbol()_, ändert ggf. den Zustand, meldet den Spielzug an die Clients und meldet die Zustände.
 
 ### _VierGewinntSpiel_
-* Verwaltung des aktiven Spielers mit _Spieler_-Objekten, gesteuert vom GameServer. Dazu sollte _VierGewinntSpiel_ eine Methode _setzeAktivenSpieler(Spieler pSpieler)_ implementieren
+* ??? Verwaltung des aktiven Spielers mit _Spieler_-Objekten, gesteuert vom GameServer. Dazu sollte _VierGewinntSpiel_ eine Methode _setzeAktivenSpieler(Spieler pSpieler)_ implementieren
