@@ -21,7 +21,8 @@ Welcome to the VierGewinnt wiki!
 * _spielerGewonnen(String str)_:
  * sollte umgewandelt werden in _spielerGewonnen()_ und nur den Status des Spielers abfragen, den die GUI repräsentiert.
 * _setzeSymbol(int i, int j)_ kann problemlos an den _GameClient_ gestellt werden.
-* Überlegung: In jedem GUI wird der eigene Spieler als gelb oder "X" gekennzeichnet, dann braucht neben dem Namen kein weiteres Identitätsmerkmal verwaltet zu werden?
+* Überlegung: In jedem GUI wird der eigene Spieler als gelb oder "X" gekennzeichnet, dann braucht neben dem Namen kein 
+* Abfrage der Mausklicks mit Mouse-Adapter statt Schleifen (wie in Minesweeper)
 
 ### ToDo ohne zugewiesene Verantwortlichkeit
 * Zustände als globale Konstanten (Interface) &#9745;
