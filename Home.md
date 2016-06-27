@@ -6,8 +6,9 @@ Welcome to the VierGewinnt wiki!
 
 ### ToDo GUI
 * Eingabefelder für IP und Port des Servers und Button zum Verbinden
-* Textfeld für den Spielernamen und ein Rückmeldefeld, ob dieser Name noch frei ist
+* Textfeld für den Spielernamen und ein Button zum Anfragen
 * Textfeld für die Darstellung der Antworten des Servers muss noch positioniert werden.
+* Textfeld für den Namen des Gegenspielers
 * Statusanzeige, ob der Spieler an der Reihe ist (aktiv/passiv)
 * _setzeNeuesSpiel()_:
  * _GameServer_ initiiert Spiel &#9745;
@@ -30,6 +31,10 @@ Welcome to the VierGewinnt wiki!
 
 ### _GameClient_ und _GUI_
 * _GUI_ übergibt dem Konstruktor _GameClient()_ auch das Button-Array und ein Textfeld zur Ausgabe der Meldungen des Servers. &#9745;
+* Konstruktor wird etwas unübersichtlich, vielleicht lieber noch ein paar Setter-Methoden schreiben:
+ * Label für Namen des Gegenspielers
+ * Ausgabefeld
+ * Button-Array
 * _GUI_ sollte nur noch Mausklicks auf Buttons verarbeiten. Die Änderung der Darstellung mit Farbe oder Beschriftung sollte von _GameClient_ aus erfolgen, weil der Gameclient auf Netzwerkereignisse reagieren kann.
 * _buttonsFreiGegeben_: Das sollte vom GameServer entschieden werden. Er verwaltet die Zustände ACTIVE und PASSIVE. GUI schickt einfach eine Anfrage an den GameServer und der entscheidet, ob der anfragende Client dazu gerade durch den Zustand ACTIVE berechtigt ist. 
  * Falls nicht, sendet er eine Fehlermeldung gemäß Protokoll
