@@ -41,6 +41,7 @@ Welcome to the VierGewinnt wiki!
 ### ToDo
 * Anbindung der Datenbank an GameServer
 * Klassendiagramme mit Java-Editor erzeugen
+* Dokumentation der Methoden
 * Protokoll um QUITs ergänzen
 * Exceptions für
  * Netzwerkverbindung (GUI)
