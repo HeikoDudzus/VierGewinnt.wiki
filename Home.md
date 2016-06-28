@@ -35,3 +35,9 @@ Welcome to the VierGewinnt wiki!
  * Falls nicht, sendet er eine Fehlermeldung gemäß Protokoll &#9745;
  * falls schon, gibt er den Zug an das _VierGewinnt_Spiel_ weiter, wartet auf Rückmeldung von _setzeSymbol()_, ändert ggf. den Zustand, meldet den Spielzug an die Clients und meldet die Zustände. &#9745;
 * **mit regulären Ausdrücken Spielernamen ohne Sonderzeichen erzwingen**
+
+### ToDo
+* Anbindung der Datenbank an GameServer
+* Klassendiagramme mit Java-Editor erzeugen
+* Protokoll um QUITs ergänzen
+
