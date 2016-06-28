@@ -1,8 +1,8 @@
 Welcome to the VierGewinnt wiki!
 
 ### ToDo Network
-* Protokoll im GameServer implementieren **WIP**
-* Protokoll (mit Zustandscache?) im _GameClient_ implementieren
+* Protokoll im GameServer implementieren 
+* Protokoll (mit Zustandscache?) im _GameClient_ implementieren &#2745;
 
 ### ToDo GUI
 * Eingabefelder für IP und Port des Servers und Button zum Verbinden
