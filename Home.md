@@ -41,4 +41,9 @@ Welcome to the VierGewinnt wiki!
 * Anbindung der Datenbank an GameServer
 * Klassendiagramme mit Java-Editor erzeugen
 * Protokoll um QUITs ergänzen
+* Exceptions für
+ * Netzwerkverbindung (GUI)
+ * parseInt (GameClient und GameServer)
+ * ?
+* +SYMBOL kann raus aus Protokoll
 
