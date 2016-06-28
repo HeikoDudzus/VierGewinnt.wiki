@@ -47,4 +47,6 @@ Welcome to the VierGewinnt wiki!
  * parseInt (GameClient und GameServer)
  * ?
 * +SYMBOL kann raus aus Protokoll
+* toString()-Methode für VierGewinntSpiel schreiben (siehe Minesweeper). Dann kann man das Spiel mit telnet spielen!
+
 
