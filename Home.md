@@ -28,6 +28,7 @@ Welcome to the VierGewinnt wiki!
  * falls schon, gibt er den Zug an das _VierGewinnt_Spiel_ weiter, wartet auf Rückmeldung von _setzeSymbol()_, ändert ggf. den Zustand, meldet den Spielzug an die Clients und meldet die Zustände.
  * muss überprüfen, ob aktiver Spieler gewonnen hat und in diesem Falle beide Clients informieren, evtl. Spiel beenden, aus Liste löschen, Clients in Zustand WAIT setzen, in die Warteschlange einfügen.
  * muss überprüfen, ob letztes Feld belegt ist und das Spiel damit unentschieden ist, gegebenenfalls beide Clients informieren, Spiel beenden, aus Liste löschen, Clients in Zustand WAIT setzen, in die Warteschlange einfügen.
+* Spiel beenden bei QUIT
 
 ### _GameClient_ und _GUI_
 * _GUI_ übergibt dem Konstruktor _GameClient()_ auch das Button-Array und ein Textfeld zur Ausgabe der Meldungen des Servers. &#9745;
