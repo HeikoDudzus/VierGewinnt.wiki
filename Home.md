@@ -11,7 +11,7 @@ Welcome to the VierGewinnt wiki!
 * JLabel für den Namen des Gegenspielers
 * JLabel für den eigenen Namen (kann vom Server verändert werden)
 * Statusanzeige, ob der Spieler an der Reihe ist (aktiv/passiv), vielleicht ein roter bzw. grüner Bereich
-* Abfrage der Mausklicks mit Mouse-Adapter statt Schleifen (wie in Minesweeper)
+* Abfrage der Mausklicks mit Mouse-Adapter statt Schleifen (wie in Minesweeper) &#9745;
 
 ### _GameServer_
 * Führt eine Warteschlange von Spielern im Zustand WAIT. &#9745;
