@@ -34,6 +34,7 @@ Welcome to the VierGewinnt wiki!
 * _buttonsFreiGegeben_: Das sollte vom GameServer entschieden werden. Er verwaltet die Zustände ACTIVE und PASSIVE. GUI schickt einfach eine Anfrage an den GameServer und der entscheidet, ob der anfragende Client dazu gerade durch den Zustand ACTIVE berechtigt ist. 
  * Falls nicht, sendet er eine Fehlermeldung gemäß Protokoll &#9745;
  * falls schon, gibt er den Zug an das _VierGewinnt_Spiel_ weiter, wartet auf Rückmeldung von _setzeSymbol()_, ändert ggf. den Zustand, meldet den Spielzug an die Clients und meldet die Zustände. &#9745;
+* **Statusvariablen entfernen, stattdessen Rückmeldungen des Servers in die JLabels der GUI schreiben**
 * **mit regulären Ausdrücken Spielernamen ohne Sonderzeichen erzwingen**
 
 ### ToDo
